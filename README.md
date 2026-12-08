@@ -1,0 +1,12 @@
+• CihazYoneticisi Sınıfı: Listeyi (_cihazlar) gizleyerek dışarıdan müdahaleyi önler ve tüm iş kurallarını kendi metotlarında toplar.
+• _bildirimServisi Alanı: Doğrudan KonsolBildirimServisi olarak değil, IBildirimServisi arayüzü tipinde tanımlanmıştır.
+• Constructor Enjeksiyonu: public CihazYoneticisi(IBildirimServisi bildirimServisi) yapıcı metodu sayesinde hangi bildirim servisinin kullanılacağı Main metodunda belirlenip içeri aktarılır.
+
+Kod Üzerinde SOLID Prensipleri ve Kullanım Amaçları
+
+• S - Tek Sorumluluk Prensibi (Single Responsibility Principle): Sınıfların görevlerini ayırarak her sınıfın yalnızca tek bir işten sorumlu olmasını sağlamak için kullanıldı. Program sınıfı sadece kullanıcıdan girdi alır ve menüyü gösterir. CihazYoneticisi sadece listeleme, ekleme ve açma/kapatma iş kurallarını yürütür. KonsolBildirimServisi ise sadece ekrana bildirim yazdırma işini üstlenir.
+• O - Açık/Kapalı Prensibi (Open/Closed Principle): Mevcut çalışan kodları bozmadan sisteme yeni özellikler ekleyebilmek için kullanıldı. Yeni bir cihaz türü (örneğin AkilliPerde) veya yeni bir bildirim türü (SmsBildirimServisi) eklemek istediğinizde CihazYoneticisi sınıfındaki metotları değiştirmenize gerek kalmaz. Sadece Cihaz sınıfından veya IBildirimServisi arayüzünden türeyen yeni bir sınıf yazmanız yeterlidir.
+• L - Liskov Yerine Geçme Prensibi (Liskov Substitution Principle): Alt sınıfların, miras aldıkları üst sınıfın yerine hiçbir hataya yol açmadan kullanılabilmesi için uygulandı. CihazYoneticisi içindeki private readonly List<Cihaz> _cihazlar; listesinde Lamba, Klima ve GuvenlikSistemi nesneleri bir arada tutulur. CihazAc veya CihazlariListele metotları cihazın türünü sorgulamadan ortak Ac() ve BilgileriGoster() metotlarını sorunsuzca çağırır.
+• I - Arayüz Ayrımı Prensibi (Interface Segregation Principle): Cihazların yalnızca kendi yeteneklerine uygun metotları almasını sağlamak için kullanıldı. Parlaklık veya sıcaklık ayarı gerektiren Ayarla(int deger) metodu ana Cihaz sınıfına konulmak yerine IAyarlanabilir arayüzüne ayrıldı. Böylece ayar özelliği olmayan GuvenlikSistemi sınıfı gereksiz bir metodu uygulamak zorunda kalmadı.
+• D - Bağımlılığın Tersine Çevrilmesi Prensibi (Dependency Inversion Principle): Üst seviye yönetici sınıfın, alt seviye somut sınıflara bağımlı kalmasını önlemek için kullanıldı. CihazYoneticisi, somut bir sınıf olan KonsolBildirimServisi yerine soyut bir arayüz olan IBildirimServisi üzerinden bildirim gönderir. Hangi bildirim servisinin kullanılacağı dışarıdan constructor aracılığıyla enjekte edilir.
+
