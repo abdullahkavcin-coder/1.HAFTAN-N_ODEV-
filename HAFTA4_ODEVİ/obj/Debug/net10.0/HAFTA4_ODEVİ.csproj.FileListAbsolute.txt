@@ -1,0 +1,16 @@
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\bin\Debug\net10.0\HAFTA4_ODEVİ.exe
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\bin\Debug\net10.0\HAFTA4_ODEVİ.deps.json
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\bin\Debug\net10.0\HAFTA4_ODEVİ.runtimeconfig.json
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\bin\Debug\net10.0\HAFTA4_ODEVİ.runtimeconfig.dev.json
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\bin\Debug\net10.0\HAFTA4_ODEVİ.dll
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\bin\Debug\net10.0\HAFTA4_ODEVİ.pdb
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\HAFTA4_ODEVİ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\HAFTA4_ODEVİ.AssemblyInfoInputs.cache
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\HAFTA4_ODEVİ.AssemblyInfo.cs
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\HAFTA4_ODEVİ.csproj.CoreCompileInputs.cache
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\HAFTA4_ODEVİ.dll
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\refint\HAFTA4_ODEVİ.dll
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\HAFTA4_ODEVİ.pdb
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\HAFTA4_ODEVİ.genruntimeconfig.cache
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\ref\HAFTA4_ODEVİ.dll
+C:\Users\MSİ\Desktop\HAFTA4_ODEVİ\obj\Debug\net10.0\HAFTA4_O.D8FA7612.Up2Date
